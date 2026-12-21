@@ -1,0 +1,6 @@
+# file biên dịch & rác từ Dev-C++
+*.exe
+*.ico
+*.o
+*.rar
+*.zip
