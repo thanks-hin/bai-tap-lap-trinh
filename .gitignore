@@ -4,3 +4,8 @@
 *.o
 *.rar
 *.zip
+# file sao lưu / dữ liệu SQL Server
+*.trn
+*.mdf
+*.ldf
+*.ndf
